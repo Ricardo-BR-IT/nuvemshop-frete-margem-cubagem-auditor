@@ -1,0 +1,58 @@
+{
+  "slug": "nuvemshop-frete-margem-cubagem-auditor",
+  "name": "Nuvemshop Frete-Margem Cubagem Auditor",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Logistics & Profitability",
+  "pitch_summary": "Executa cálculo de cubagem 3D (bin packing) em tempo real para comparar o frete cobrado do cliente com o custo real do transportador (Correios/Melhor Envio), bloqueando prejuízos por divergência de peso cubado.",
+  "price_display": "R$ 89,00/mês + R$ 0,45 por pedido auditado",
+  "actions": [
+    "calculate_volumetric_bin_packing",
+    "audit_shipping_cost_leakage",
+    "update_shipping_carrier_overrides"
+  ],
+  "sample_payload": {
+    "cart_items": [
+      {
+        "id": 101,
+        "qty": 2,
+        "dims": [
+          30,
+          30,
+          30
+        ],
+        "weight": 1.5
+      },
+      {
+        "id": 202,
+        "qty": 1,
+        "dims": [
+          10,
+          10,
+          50
+        ],
+        "weight": 0.8
+      }
+    ],
+    "available_boxes": [
+      {
+        "name": "Caixa Padrão G",
+        "dims": [
+          60,
+          40,
+          40
+        ],
+        "max_weight": 20.0
+      }
+    ],
+    "carrier_volumetric_factor": 6000,
+    "quoted_value_nuvemshop": 42.9,
+    "is_b2b_cnpj": true
+  },
+  "scopes": [
+    "read_orders",
+    "read_products",
+    "write_shipping_methods",
+    "read_shipping_methods"
+  ],
+  "payment_url": "https://buy.stripe.com/00waEZaoh9Ki6G80VJ9MZ28"
+}
